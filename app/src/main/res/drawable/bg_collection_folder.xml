@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- 文件夹主体（含页签） -->
+    <path
+        android:fillColor="#E3AF2E"
+        android:pathData="M6,24 Q6,20 10,20 L34,20 Q37,20 39,22 L44,27 L90,27 Q94,27 94,31 L94,88 Q94,92 90,92 L10,92 Q6,92 6,88 Z" />
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M10,33 L90,33 L90,88 Q90,90 88,90 L12,90 Q10,90 10,88 Z" />
+    <!-- 顶部高光 -->
+    <path
+        android:fillColor="#FFDE7A"
+        android:pathData="M10,33 L90,33 L90,38 L10,38 Z" />
+</vector>

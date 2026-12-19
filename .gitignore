@@ -1,0 +1,18 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local build/tooling leftovers (not part of the source tree)
+.kotlin/
+.android_tool/
+.tmp/
+.tmp_yc/
+dist/
+*.apk
+*.aab
+*.idsig
