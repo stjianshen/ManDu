@@ -16,6 +16,15 @@
 - 1.0 的 release 包使用仓库内的开发签名证书（`debug.keystore`），与 debug 包同签名，两者可以覆盖安装并保留数据。该证书**仅用于侧载测试，不适用于应用商店发布**。
 - 删除的漫画会先移到来源根目录的 `.mandu_trash/`，可在书架「⋮ → 回收站」恢复。升级或重装前，重要的阅读进度与书签建议自行备份。
 
+### 病毒扫描
+
+`ManDu-release-1.0.apk`（SHA-256 `ac63dd115bbeefe1d0c7f004941eacc7f4ce314fd33dbd035855e34e6dc19a29`）已于 2026-12-25 提交 [VirusTotal](https://www.virustotal.com/gui/file/ac63dd115bbeefe1d0c7f004941eacc7f4ce314fd33dbd035855e34e6dc19a29) 做多引擎扫描：
+
+- 页面显示 **0 / 66 家安全厂商报毒**；详细统计为 0 malicious、0 suspicious、66 undetected，另有 1 个引擎超时、7 个引擎不支持该文件类型（共 74 个引擎条目）。
+- VirusTotal 的多引擎结果仅供参考，不能保证文件绝对安全；请优先从本仓库 Releases 下载并核对 SHA-256。提交 VirusTotal 的样本会分享给安全社区；应用本身未申请网络权限。
+
+![VirusTotal 扫描结果：0 / 66 家安全厂商报毒](assets/virustotal-1.0.0.png)
+
 ## 功能
 
 ### 书架与来源

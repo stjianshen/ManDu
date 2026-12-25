@@ -17,6 +17,14 @@
 
 ---
 
+## 2026-12-25
+
+### Docs（补充 v1.0.0 发布包 VirusTotal 扫描结果）
+- `README.md` 新增「病毒扫描」小节，记录 2026-12-25 对 `ManDu-release-1.0.apk`（SHA-256 `ac63dd115bbeefe1d0c7f004941eacc7f4ce314fd33dbd035855e34e6dc19a29`）的 VirusTotal 报告：页面显示 **0 / 66 家安全厂商报毒**（详细统计 0 malicious、0 suspicious、66 undetected、1 timeout、7 type-unsupported）；新增报告截图 `assets/virustotal-1.0.0.png`，并注明多引擎结果仅供参考、仍需核对 SHA-256。
+  - 原因：公开分享的 APK 需要可核对的第三方安全扫描结果；cangku.moe 稿件 230605 也因缺少 VirusTotal 结果被退回（退回理由「请增加 https://www.virustotal.com/gui/ 病毒扫描结果」），需要同步补全。
+  - 影响：仅文档与扫描证据；未改代码、资源、构建配置或应用行为，APK 未重新构建，`versionName 1.0 / versionCode 1`、`v1.0.0` tag 与 Release 附件保持不变。同日 cangku.moe 文章 230605 的正文新增「六、病毒扫描结果」并重新提交审核。
+  - 验证：VirusTotal 报告页截图、`/ui/files/<sha256>` 返回的 `last_analysis_stats` 为 `{malicious:0, suspicious:0, undetected:66, timeout:1, type-unsupported:7}`，文件大小 14,831,636 字节、SHA-256 与本地发布包一致，扫描时间 2026-12-25 21:07（UTC+8）；`git diff --check` 通过。未改代码，无需重跑单测或重新构建 APK。
+
 ## 2026-12-19
 
 ### Docs / Changed（公开 GitHub 仓库与 v1.0.0 首发准备）
